@@ -3,7 +3,9 @@
    ========================================================================== */
 
 /* Modern CSS Reset */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -43,7 +45,12 @@ body {
 }
 
 /* Headings */
-h1, h2, h3, h4, h5, h6,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
 .display-title,
 .section-headline {
   font-family: var(--font-display);
@@ -54,11 +61,25 @@ h1, h2, h3, h4, h5, h6,
   line-height: var(--leading-tight);
 }
 
-h1 { font-size: var(--text-4xl); }
-h2 { font-size: var(--text-3xl); }
-h3 { font-size: var(--text-2xl); }
-h4 { font-size: var(--text-xl); }
-h5 { font-size: var(--text-lg); }
+h1 {
+  font-size: var(--text-4xl);
+}
+
+h2 {
+  font-size: var(--text-3xl);
+}
+
+h3 {
+  font-size: var(--text-2xl);
+}
+
+h4 {
+  font-size: var(--text-xl);
+}
+
+h5 {
+  font-size: var(--text-lg);
+}
 
 /* Paragraphs & Text */
 p {
@@ -106,7 +127,11 @@ select:focus-visible {
 }
 
 /* Media & Performance */
-img, picture, video, canvas, svg {
+img,
+picture,
+video,
+canvas,
+svg {
   display: block;
   max-width: 100%;
   height: auto;
@@ -114,7 +139,8 @@ img, picture, video, canvas, svg {
 
 img {
   image-rendering: auto;
-  transform: translateZ(0); /* Hardware accelerate image rendering for smoother scrolling */
+  transform: translateZ(0);
+  /* Hardware accelerate image rendering for smoother scrolling */
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
 }
@@ -126,7 +152,8 @@ img[loading="lazy"] {
 }
 
 /* Lists */
-ul, ol {
+ul,
+ol {
   list-style: none;
 }
 
@@ -204,4 +231,3 @@ button {
 .dest-main-frame {
   transform: translateZ(0);
 }
-
