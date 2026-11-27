@@ -972,7 +972,7 @@ export const DESTINATION_DETAILS_MAP: Record<string, DestinationDetail> = {
     startingPrice: '₹ 21,999',
     numericPrice: 21999,
     image: '/tour_spiti.webp',
-    pdfUrl: '/spiti.pdf',
+    pdfUrl: '/spitival.pdf',
     frameColor: '#C29B53',
     region: 'SPITI VALLEY',
     elevation: '15,059 FT / 4,590 M',
@@ -987,7 +987,7 @@ export const DESTINATION_DETAILS_MAP: Record<string, DestinationDetail> = {
         durationFull: '9 Days - 8 Nights',
         startingPrice: '₹ 21,999',
         numericPrice: 21999,
-        pdfUrl: '/spiti.pdf',
+        pdfUrl: '/spitival.pdf',
         about: {
           overview: 'Himalayan Traverse: Kullu to Manali via Kaza (9 Days / 8 Nights). An extreme, high-altitude journey riding the roof of the world through Jalori Pass, Kinnaur Valley, Chitkul frontier, ancient monasteries, high salt passes, and starry Chandratal Moon Lake.',
           highlights: [

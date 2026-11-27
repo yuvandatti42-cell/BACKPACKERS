@@ -160,7 +160,9 @@ export const DestinationDetailPage: React.FC<DestinationDetailPageProps> = ({
                 <img 
                   src={detail.image} 
                   alt={detail.title} 
-                  className="hero-poster-img" 
+                  className="hero-poster-img"
+                  decoding="async"
+                  fetchPriority="high"
                 />
                 
                 {/* floating mobile back arrow over hero photo */}

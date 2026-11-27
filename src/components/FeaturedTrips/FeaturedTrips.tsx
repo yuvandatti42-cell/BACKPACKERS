@@ -22,7 +22,7 @@ export const FeaturedTrips: React.FC = () => {
           {TRIPS_DATA.map((trip) => (
             <article key={trip.id} className="route-item">
               <div className="route-media-frame">
-                <img src={trip.image} alt={trip.alt} loading="lazy" />
+                <img src={trip.image} alt={trip.alt} loading="lazy" decoding="async" />
               </div>
               
               <div className="route-header-info">

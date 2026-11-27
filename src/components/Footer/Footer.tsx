@@ -15,7 +15,11 @@ export const Footer: React.FC = () => {
             <img 
               src="/logof.webp" 
               alt="Backpackers Destinations Logo" 
-              className="footer-logo-img" 
+              className="footer-logo-img"
+              width="48"
+              height="48"
+              loading="lazy"
+              decoding="async" 
             />
           </a>
         </div>

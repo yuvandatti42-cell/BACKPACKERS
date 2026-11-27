@@ -11,6 +11,7 @@ export const AboutSection: React.FC = () => {
               src="/in.webp" 
               alt="Experienced overland travel guide standing beside their bike overlooking high mountain peaks" 
               loading="lazy" 
+              decoding="async"
             />
           </div>
 

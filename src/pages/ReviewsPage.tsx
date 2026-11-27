@@ -320,6 +320,7 @@ export const ReviewsPage: React.FC<ReviewsPageProps> = ({ onNavigate, onOpenBook
                           className="featured-slide-img"
                           style={{ objectPosition: slide.objectPosition || 'center center' }}
                           loading={idx === 0 ? 'eager' : 'lazy'}
+                          decoding="async"
                         />
                       </div>
                     ))}

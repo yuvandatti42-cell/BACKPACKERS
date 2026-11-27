@@ -105,11 +105,24 @@ select:focus-visible {
   outline-offset: 3px;
 }
 
-/* Media */
+/* Media & Performance */
 img, picture, video, canvas, svg {
   display: block;
   max-width: 100%;
   height: auto;
+}
+
+img {
+  image-rendering: auto;
+  transform: translateZ(0); /* Hardware accelerate image rendering for smoother scrolling */
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* Smooth fade-in presentation for lazily loaded images */
+img[loading="lazy"] {
+  opacity: 1;
+  transition: opacity 0.25s ease-out;
 }
 
 /* Lists */

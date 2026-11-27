@@ -233,6 +233,7 @@ export const RegionExplorePage: React.FC<RegionExplorePageProps> = ({ regionId, 
                           alt={trip.title} 
                           className="poster-img"
                           loading="lazy"
+                          decoding="async"
                         />
                         <div className="poster-gradient" />
                         <span className="poster-number">#{trip.number}</span>

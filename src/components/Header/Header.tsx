@@ -156,7 +156,11 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, onOpenBookModal, cur
                 <img 
                   src="/logof.webp" 
                   alt="Backpackers Destinations Logo" 
-                  className="brand-logo-img" 
+                  className="brand-logo-img"
+                  width="38"
+                  height="38"
+                  fetchPriority="high"
+                  decoding="async"
                 />
               </div>
               <div className="brand-center-text">
@@ -191,7 +195,10 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, onOpenBookModal, cur
                 <img 
                   src="/gslogo.webp" 
                   alt="Gear Station Logo" 
-                  className="gear-station-logo-img" 
+                  className="gear-station-logo-img"
+                  width="26"
+                  height="26"
+                  decoding="async" 
                 />
               </div>
               <span className="gear-station-text">GET YOUR GEAR</span>
@@ -302,7 +309,11 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, onOpenBookModal, cur
               <img 
                 src="/gslogo.webp" 
                 alt="Gear Station Logo" 
-                className="gear-station-logo-img" 
+                className="gear-station-logo-img"
+                width="26"
+                height="26"
+                loading="lazy"
+                decoding="async" 
               />
             </div>
             <span className="mobile-gear-station-text">GET YOUR GEAR</span>
